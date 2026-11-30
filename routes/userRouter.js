@@ -38,7 +38,7 @@ router.get("/auth/google", passport.authenticate("google", {
   prompt: "select_account" 
 }));
 router.get("/auth/google/callback", 
-  passport.authenticate("google", { failureRedirect: "http://decibelx.shop/login" }),
+  passport.authenticate("google", { failureRedirect: "https://decibelx.onrender.com/login" }),
   userController.googleCallback
 );
 
