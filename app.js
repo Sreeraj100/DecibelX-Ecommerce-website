@@ -56,7 +56,7 @@ app.use((req, res) => {
 
 
 app.listen(process.env.PORT,()=>{
-    console.log("Server is running http://localhost:3000")
+    console.log("Server is running")
 })
 
 
