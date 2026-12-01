@@ -250,7 +250,7 @@
 
       req.session.email = req.user._json.email;
       req.session.loginSession = true;
-      res.redirect("http://localhost:3000/");
+      res.redirect("http://decibelx.onrender.com");
     } catch (err) {
       console.error("Error in googleCallback:", err);
       next(new AppError('Sorry...Something went wrong', 500));
